@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1052377385678",
+    "firebase_url": "https://mochi-cd1e8-default-rtdb.firebaseio.com",
+    "project_id": "mochi-cd1e8",
+    "storage_bucket": "mochi-cd1e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052377385678:android:14d4048206f70666625e9f",
+        "android_client_info": {
+          "package_name": "com.example.voice_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHpJ985mJCZbFqI5vVpQW6aY0spVJvSC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052377385678:android:6a4dc6a24d645f4f625e9f",
+        "android_client_info": {
+          "package_name": "com.mochi.voicechat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHpJ985mJCZbFqI5vVpQW6aY0spVJvSC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,37 @@
+name: mochi_voice_chat
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  google_sign_in: ^6.2.1
+  image_picker: ^1.1.2
+  country_picker: ^2.0.26
+  shared_preferences: ^2.3.2
+  file_picker: ^8.1.2
+
+  # Firebase Dependencies Added
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - shorebird.yaml

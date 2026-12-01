@@ -1,0 +1,9 @@
+io.flutter.plugins.firebase.firestore.cloud_firestore-main-0 C:\Users\jakin\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\src\main\res
+io.flutter.plugins.firebase.firestore.cloud_firestore-release-1 C:\Users\jakin\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\src\release\res
+io.flutter.plugins.firebase.firestore.cloud_firestore-pngs-2 D:\mochi_new\build\cloud_firestore\generated\res\pngs\release
+io.flutter.plugins.firebase.firestore.cloud_firestore-updated_navigation_xml-3 D:\mochi_new\build\cloud_firestore\generated\updated_navigation_xml\release
+io.flutter.plugins.firebase.firestore.cloud_firestore-mergeReleaseResources-4 D:\mochi_new\build\cloud_firestore\intermediates\incremental\release\mergeReleaseResources\merged.dir
+io.flutter.plugins.firebase.firestore.cloud_firestore-mergeReleaseResources-5 D:\mochi_new\build\cloud_firestore\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+io.flutter.plugins.firebase.firestore.cloud_firestore-release-6 D:\mochi_new\build\cloud_firestore\intermediates\merged_res\release\mergeReleaseResources
+io.flutter.plugins.firebase.firestore.cloud_firestore-release-7 D:\mochi_new\build\cloud_firestore\intermediates\packaged_res\release\packageReleaseResources
+gradleHome-0 C:\Users\jakin\.gradle

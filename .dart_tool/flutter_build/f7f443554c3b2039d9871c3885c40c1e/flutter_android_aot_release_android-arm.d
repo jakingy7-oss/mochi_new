@@ -1,0 +1,1 @@
+ D:\\mochi_new\\build\\android\\shorebird\\armeabi-v7a\\App.ref.link: 

@@ -1,0 +1,10 @@
+com.mochi.voicechat.app-main-0 D:\mochi_new\android\app\src\main\res
+com.mochi.voicechat.app-release-1 D:\mochi_new\android\app\src\release\res
+com.mochi.voicechat.app-pngs-2 D:\mochi_new\build\app\generated\res\pngs\release
+com.mochi.voicechat.app-res-3 D:\mochi_new\build\app\generated\res\processReleaseGoogleServices
+com.mochi.voicechat.app-updated_navigation_xml-4 D:\mochi_new\build\app\generated\updated_navigation_xml\release
+com.mochi.voicechat.app-packageReleaseResources-5 D:\mochi_new\build\app\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.mochi.voicechat.app-packageReleaseResources-6 D:\mochi_new\build\app\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.mochi.voicechat.app-merged-not-compiled-resources-7 D:\mochi_new\build\app\intermediates\merged-not-compiled-resources\release
+com.mochi.voicechat.app-release-8 D:\mochi_new\build\app\intermediates\merged_res\release\mergeReleaseResources
+gradleHome-0 C:\Users\jakin\.gradle
